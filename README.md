@@ -5,6 +5,6 @@ A human-centered coding skill that prevents one-shotting by breaking tasks into 
 ## Install
 
 ```bash
-npx skills add <your-github-username>/diffusive-skill
+npx skills add rafael-sant-ana/diffusive-coding-skill
 ```
 
